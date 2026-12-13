@@ -2158,6 +2158,14 @@ async def chat(
         ),
     ),
     temperature: float = typer.Option(None, help="Temperature for model"),
+    reasoning_effort: str = typer.Option(
+        None,
+        help=(
+            "Reasoning effort for models that support it, passed to the model "
+            "provider unchanged; accepted values are provider-specific. If not "
+            "set, the provider default is used"
+        ),
+    ),
     structured_output: str = typer.Option(
         None, help="Path to JSON schema file for structured output"
     ),
@@ -2401,6 +2409,7 @@ async def chat(
             model=model_name,
             api_key=api_key,
             temperature=temperature,
+            reasoning_effort=reasoning_effort,
         )
 
         # Configure structured output on the agent. Provider-native output is the

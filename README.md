@@ -529,6 +529,7 @@ Minutus uses the OpenAI-compatible API format. The following options are availab
 | `--api-key-file` | Read the API key from a UTF-8 file | — |
 | `--base-url` | Base URL for the LLM API (or set `MINUTUS_OPENAI_BASE_URL`) | — |
 | `--temperature` | Temperature for model | — |
+| `--reasoning-effort` | Reasoning effort for reasoning models, passed to the provider unchanged (e.g. `minimal`, `low`, `medium`, `high`; accepted values are provider-specific) | — |
 | `--system-prompt` | System prompt for the AI | — |
 | `--system-prompt-file` | Path to file containing system prompt | — |
 | `--prompt` | Prompt for single-query mode | — |
